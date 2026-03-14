@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SharpAutoWhisper.Cli/SharpAutoWhisper.Cli.csproj" />
+  <Project Path="SharpAutoWhisper.Media/SharpAutoWhisper.Media.csproj" />
+  <Project Path="SharpAutoWhisper.Runtime/SharpAutoWhisper.Runtime.csproj" />
+  <Project Path="SharpAutoWhisper.Shared/SharpAutoWhisper.Shared.csproj" />
+</Solution>
